@@ -2,7 +2,7 @@ Welcome to the Pinteresting wiki!
 
 # Pinteresting Proposal
 
-[Pintereseting Heroku]() 
+[Pintereseting]() 
 
 + [MVP Live](https://github.com/deborahwei/pinteresting/wiki/MVP-list) 
 + [Database Schema](https://github.com/deborahwei/pinteresting/wiki/Database-Schema)
