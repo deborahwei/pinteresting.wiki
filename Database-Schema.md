@@ -46,21 +46,6 @@
 * index on `user_id`
 * `belongs_to user`
 
-## `follows`(bonus) 
-
-|   **column**  | **data type** | **details**   |
-| ------------- | ------------- | ------------- |
-|      `id`       |     integer   | not null, primary key |
-|      `follower_id`       |     integer   | not null, indexed, foreign_key |
-|      `following_id`       |     integer   | not null, indexed, foreign_key |
-| created_at  | datetime | not null|
-| updated_at | datetime| not null|
-
-* index on `follower_id`
-* index on `following_id`
-* index on `[:follower_id, :following_id], unique: true`
-* `belongs_to user`
-
 ## `comments`
 
 |   **column**  | **data type** | **details**   |
@@ -76,4 +61,19 @@
 * index on `pin_id`
 * `belongs_to user`
 * `belongs_to pin`
+
+## `follows`(bonus) 
+
+|   **column**  | **data type** | **details**   |
+| ------------- | ------------- | ------------- |
+|      `id`       |     integer   | not null, primary key |
+|      `follower_id`       |     integer   | not null, indexed, foreign_key |
+|      `following_id`       |     integer   | not null, indexed, foreign_key |
+| created_at  | datetime | not null|
+| updated_at | datetime| not null|
+
+* index on `follower_id`
+* index on `following_id`
+* index on `[:follower_id, :following_id], unique: true`
+* `belongs_to user`
 
