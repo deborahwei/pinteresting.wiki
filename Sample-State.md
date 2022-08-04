@@ -18,7 +18,7 @@
 * `has_many followers`
 * `has_many followings`
 
-## boards 
+## `boards` 
 
 |   **column**  | **data type** | **details**   |
 | ------------- | ------------- | ------------- |
@@ -32,7 +32,7 @@
 * `has_many pins`
 * `belongs_to user`
 
-## pins 
+## `pins` 
 
 |   **column**  | **data type** | **details**   |
 | ------------- | ------------- | ------------- |
@@ -46,7 +46,7 @@
 * index on `user_id`
 * `belongs_to user`
 
-## follows
+## `follows`
 
 |   **column**  | **data type** | **details**   |
 | ------------- | ------------- | ------------- |
