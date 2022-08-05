@@ -3,7 +3,7 @@
 ## Not Logged In?
 1.`/`
   * `Splash`
-  -`SessionForm`
+  * `SessionForm`
 * `/login`
   -`SessionForm`
 * `/signup`
