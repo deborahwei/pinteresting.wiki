@@ -50,7 +50,8 @@
            description: "A journey is a heart's map",
            public: true, 
            userId: 1,
-           pinsId: [1]
+           pinsId: [1], 
+           comments: [1]
         },
         2: {
            id: 2,
@@ -58,19 +59,22 @@
            description: "Live where you love",
            public: true, 
            userId: 2,
-           pinsId: [2]
+           pinsId: [2], 
+           comments: [2]
         }
      },
-     follows: {
+     comments: {
         1: {
-           id: 1,
-           follower_id: 1,
-           following_id: 2
+           id: 1
+           text: "where is this from?",
+           pin_id: 1,
+           user_id: 1
         },
         2: {
            id: 2
-           follower_id: 2,
-           following_id: 1
+           text: "omg so pretty",
+           pin_id: 2,
+           user_id: 2
         },
      }
    },
