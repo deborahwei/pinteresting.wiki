@@ -1,8 +1,8 @@
 # Frontend Routes 
 
 ## Not Logged In?
-1. `/`
-  -`Splash`
+1.`/`
+   -`Splash`
   -`SessionForm`
 * `/login`
   -`SessionForm`
