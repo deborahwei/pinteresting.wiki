@@ -1,63 +1,90 @@
-# Postgres Database Schema
+```
+{
+   entities {
+     users: {
+       1: {
+           id: 1,
+           name: Demo User
+           username: "demo",
+           email: "demo@gmail.com",
+           age: 22,
+           pins: [1],
+           savedPins: [3] 
+           boards: [1],
+           followers: [2],
+           followings: [2]
+       },
+       2: {
+           id: 2,
+           username: "debbidodah",
+           name: Deborah Wei
+           email: "deborahwei@gmail.com",
+           age: 22,
+           pins: [2],
+           savedPins: [1] 
+           boards: [2],
+           followers: [1]
+           followings: [1]
+       },
+     pins: {
+       1: {
+           id: 1,
+           title: "European summer",
+           description: "Laugh live love, 
+           userId: 1,
+           boardId: 1, 
+           url: ""
+       },
+       2: {
+           id: 2,
+           title: "This ivy house",
+           description: "Leaves for days", 
+           userId: 2,
+           boardId: 2, 
+           url: ""
+       },
+     boards: {
+        1: {
+           id: 1,
+           name: "Travel inspo",
+           description: "A journey is a heart's map",
+           public: true, 
+           userId: 1,
+           pinsId: [1]
+        },
+        2: {
+           id: 2,
+           name: "House inspo",
+           description: "Live where you love",
+           public: true, 
+           userId: 2,
+           pinsId: [2]
+        }
+     },
+     follows: {
+        1: {
+           id: 1,
+           follower_id: 1,
+           following_id: 2
+        },
+        2: {
+           id: 2
+           follower_id: 2,
+           following_id: 1
+        },
+     }
+   },
+  ui: {
+    loading: true/false,
+    modalOpen: true/false
+  },
+  errors: {
+    userErrors: ["Username or Password can't be blank"],
+    sessionErrors: ["Invalid Username or Password Combination"],
+    pinErrors: ["Title can't be blank"],
+  },
+  session: { currentUserId: 1 }
+  
+}
 
-## `users`
-|   **column**  | **data type** | **details**   |
-| ------------- | ------------- | ------------- |
-|      `id`       |     integer   | not null, primary key |
-| `username`  | string | not null, indexed, unique|
-| `password_digest` | string | not null|
-| `session_token`  | string | not null, indexed, unique|
-| `created_at`  | datetime | not null|
-| `updated_at` | datetime| not null|
-
-* index on `username, unique: true`
-* index on `email, unique: true`
-* index on `session_token, unique: true`
-* `has_many pins`
-* `has_many boards`
-* `has_many followers`
-* `has_many followings`
-
-## `boards` 
-
-|   **column**  | **data type** | **details**   |
-| ------------- | ------------- | ------------- |
-|      `id`       |     integer   | not null, primary key |
-| `name`  | string | not null|
-| `user_id` | integer | not null, indexed, foreign_key|
-| created_at  | datetime | not null|
-| updated_at | datetime| not null|
-
-* index on `user_id`
-* `has_many pins`
-* `belongs_to user`
-
-## `pins` 
-
-|   **column**  | **data type** | **details**   |
-| ------------- | ------------- | ------------- |
-|      `id`       |     integer   | not null, primary key |
-| `title`  | string | not null|
-| `user_id` | integer | not null, indexed, foreign_key|
-| description  | body | |
-| created_at  | datetime | not null|
-| updated_at | datetime| not null|
-
-* index on `user_id`
-* `belongs_to user`
-
-## `follows`
-
-|   **column**  | **data type** | **details**   |
-| ------------- | ------------- | ------------- |
-|      `id`       |     integer   | not null, primary key |
-|      `follower_id`       |     integer   | not null, indexed, foreign_key |
-|      `following_id`       |     integer   | not null, indexed, foreign_key |
-| created_at  | datetime | not null|
-| updated_at | datetime| not null|
-
-* index on `follower_id`
-* index on `following_id`
-* index on `[:follower_id, :following_id], unique: true`
-* `belongs_to user`
-
+```
