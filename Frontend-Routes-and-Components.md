@@ -4,9 +4,9 @@
 1.`/`
   * `Splash`
   * `SessionForm`
-2. `/login`
+2.`/login`
   * `SessionForm`
-3. `/signup`
+3.`/signup`
   * `SessionForm`
 
 ## Logged In?
