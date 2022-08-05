@@ -2,12 +2,12 @@
 
 ## Not Logged In?
 * `/`
-  `Splash`
-  `SessionForm`
+  -`Splash`
+  -`SessionForm`
 * `/login`
-  `SessionForm`
+  -`SessionForm`
 * `/signup`
-  `SessionForm`
+  -`SessionForm`
 
 ## Logged In?
 /home
