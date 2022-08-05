@@ -10,17 +10,17 @@
    * `SessionForm`
 
 ## Logged In?
-/home
-PinIndex
-PinIndexItem
-/users/:userId
-Profile
-SavedPinsIndex
-SavedPinsIndexItem
-/pins/new
-NewPinForm
-/pins/:pinId
-PinShow
-/pins/:pinId/edit
-EditPinForm
-Footer
+1. `/home`
+   * `PinIndex`
+   * `PinIndexItem`
+2. `/users/:userId`
+   * `Profile`
+     * `SavedPinsIndex`
+       * `SavedPinsIndexItem`
+3. `/pins/new`
+   * `NewPinForm`
+4. `/pins/:pinId`
+   * `PinShow`
+5. `/pins/:pinId/edit`
+   * `EditPinForm`
+
