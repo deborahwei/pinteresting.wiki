@@ -25,8 +25,8 @@
 |      `id`       |     integer   | not null, primary key |
 | `name`  | string | not null|
 | `user_id` | integer | not null, indexed, foreign_key|
-| created_at  | datetime | not null|
-| updated_at | datetime| not null|
+| `created_at`  | datetime | not null|
+| `updated_at` | datetime| not null|
 
 * index on `user_id`
 * `has_many pins`
@@ -40,8 +40,8 @@
 | `title`  | string | not null|
 | `user_id` | integer | not null, indexed, foreign_key|
 | description  | body | |
-| created_at  | datetime | not null|
-| updated_at | datetime| not null|
+| `created_at`  | datetime | not null|
+| `updated_at` | datetime| not null|
 
 * index on `user_id`
 * `belongs_to user`
@@ -54,8 +54,8 @@
 |      `user_id`       |     integer   | not null, indexed, foreign_key |
 |      `pin_id`       |     integer   | not null, indexed, foreign_key |
 |      `text`       |     body   | not null|
-| created_at  | datetime | not null|
-| updated_at | datetime| not null|
+| `created_at`  | datetime | not null|
+| `updated_at` | datetime| not null|
 
 * index on `user_id`
 * index on `pin_id`
@@ -69,8 +69,8 @@
 |      `id`       |     integer   | not null, primary key |
 |      `follower_id`       |     integer   | not null, indexed, foreign_key |
 |      `following_id`       |     integer   | not null, indexed, foreign_key |
-| created_at  | datetime | not null|
-| updated_at | datetime| not null|
+| `created_at`  | datetime | not null|
+| `updated_at` | datetime| not null|
 
 * index on `follower_id`
 * index on `following_id`
