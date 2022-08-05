@@ -4,10 +4,10 @@
 1. `/`
    * `Splash`
    * `SessionForm`
-2.`/login`
-  * `SessionForm`
-3.`/signup`
-  * `SessionForm`
+2. `/login`
+   * `SessionForm`
+3. `/signup`
+   * `SessionForm`
 
 ## Logged In?
 /home
