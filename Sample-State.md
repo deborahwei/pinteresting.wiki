@@ -6,8 +6,6 @@
            id: 1,
            name: Demo User
            username: "demo",
-           email: "demo@gmail.com",
-           age: 22,
            pins: [1],
            savedPins: [3] 
            boards: [1],
@@ -18,8 +16,6 @@
            id: 2,
            username: "debbidodah",
            name: Deborah Wei
-           email: "deborahwei@gmail.com",
-           age: 22,
            pins: [2],
            savedPins: [1] 
            boards: [2],
